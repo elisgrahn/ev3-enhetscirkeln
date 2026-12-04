@@ -34,6 +34,7 @@ När joysticken startar kalibrerar den sig själv: varje spak körs till sitt en
 | `joystickserver.py` | Joysticken | Kalibrerar spakarna, räknar fram hjulhastigheterna och skickar dem (Bluetooth-server). |
 | `joystickreciever.py` | Roboten | Ansluter till joysticken, tar emot hastigheterna och kör hjulen. |
 | `remotecontroller.py` | Roboten | En tidigare version som styrs med LEGO:s IR-fjärrkontroll i stället för joysticken. |
+| `docs/enhetscirkeln-instruktionsmanual.pdf` | – | Manualen jag lämnade till skolan (2022): hur roboten styrs med fjärrkontrollen och med joysticken. |
 | `model/enhetscirkeln.io` | – | Stud.io-modellen av roboten och joysticken (december 2021). Öppnas i [Stud.io](https://www.bricklink.com/v3/studio/download.page). |
 
 ## Köra den
